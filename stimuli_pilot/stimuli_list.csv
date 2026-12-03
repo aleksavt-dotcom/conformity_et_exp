@@ -1,0 +1,53 @@
+﻿id,file,motif,type,source_file
+shirt_01,shirt_01.png,001_circles,original,shirt_001_circles.png
+shirt_02,shirt_02.png,002_stripes,original,shirt_002_stripes.png
+shirt_03,shirt_03.png,003_mountains,original,shirt_003_mountains.png
+shirt_04,shirt_04.png,004_waves,original,shirt_004_waves.png
+shirt_05,shirt_05.png,005_halftone,original,shirt_005_halftone.png
+shirt_06,shirt_06.png,006_blobs,original,shirt_006_blobs.png
+shirt_07,shirt_07.png,009_lowpoly,original,shirt_009_lowpoly.png
+shirt_08,shirt_08.png,010_leaf,original,shirt_010_leaf.png
+shirt_09,shirt_09.png,011_planet,original,shirt_011_planet.png
+shirt_10,shirt_10.png,012_pixel_rocket,original,shirt_012_pixel_rocket.png
+shirt_11,shirt_11.png,014_bauhaus,original,shirt_014_bauhaus.png
+shirt_12,shirt_12.png,015_contours,original,shirt_015_contours.png
+shirt_13,shirt_13.png,016_checker,original,shirt_016_checker.png
+shirt_14,shirt_14.png,017_arches,fixed (redrawn),"shirt_017_arches.png (обрезан, перерисован)"
+shirt_15,shirt_15.png,018_sunburst,original,shirt_018_sunburst.png
+shirt_16,shirt_16.png,019_diamonds,original,shirt_019_diamonds.png
+shirt_17,shirt_17.png,020_spiral,original,shirt_020_spiral.png
+shirt_18,shirt_18.png,021_hexagon_lattice,original,shirt_021_hexagon_lattice.png
+shirt_19,shirt_19.png,022_interlocking_rings,original,shirt_022_interlocking_rings.png
+shirt_20,shirt_20.png,023_zigzag,original,shirt_023_zigzag.png
+shirt_21,shirt_21.png,024_ribbons,original,shirt_024_ribbons.png
+shirt_22,shirt_22.png,025_meander,original,shirt_025_meander.png
+shirt_23,shirt_23.png,027_rosette,original,shirt_027_rosette.png
+shirt_24,shirt_24.png,029_eclipse,fixed (redrawn),"shirt_029_eclipse.png (обрезан, перерисован)"
+shirt_25,shirt_25.png,030_wave_bands,original,shirt_030_wave_bands.png
+shirt_26,shirt_26.png,031_stained_glass,original,shirt_031_stained_glass.png
+shirt_27,shirt_27.png,032_circle_cluster,original,shirt_032_circle_cluster.png
+shirt_28,shirt_28.png,033_woven_grid,original,shirt_033_woven_grid.png
+shirt_29,shirt_29.png,034_broken_arcs,fixed (redrawn),"shirt_034_broken_arcs.png (обрезан, перерисован)"
+shirt_30,shirt_30.png,035_topographic_loops,fixed (redrawn),"shirt_035_topographic_loops.png (обрезан, перерисован)"
+shirt_31,shirt_31.png,036_geometry_stack,original,shirt_036_geometry_stack.png
+shirt_32,shirt_32.png,037_crossed_ribbons,original,shirt_037_crossed_ribbons.png
+shirt_33,shirt_33.png,038_star_polygons,original,shirt_038_star_polygons.png
+shirt_34,shirt_34.png,039_lissajous,original,shirt_039_lissajous.png
+shirt_35,shirt_35.png,040_warped_checker,original,shirt_040_warped_checker.png
+shirt_36,shirt_36.png,041_radial_tiles,original,shirt_041_radial_tiles.png
+shirt_37,shirt_37.png,043_bridge_arches,fixed (redrawn),"shirt_043_bridge_arches.png (обрезан, перерисован)"
+shirt_38,shirt_38.png,045_triangle_mosaic,original,shirt_045_triangle_mosaic.png
+shirt_39,shirt_39.png,046_branch_network,original,shirt_046_branch_network.png
+shirt_40,shirt_40.png,048_fan_lines,original,shirt_048_fan_lines.png
+shirt_41,shirt_41.png,tartan,new (drawn),—
+shirt_42,shirt_42.png,clouds,new (drawn),—
+shirt_43,shirt_43.png,terrazzo,new (drawn),—
+shirt_44,shirt_44.png,folk_flower,new (drawn),—
+shirt_45,shirt_45.png,bricks,new (drawn),—
+shirt_46,shirt_46.png,moon_phases,new (drawn),—
+shirt_47,shirt_47.png,cactus,new (drawn),—
+shirt_48,shirt_48.png,memphis,new (drawn),—
+practice_1,practice/practice_1.png,f05_v03_mountains_green,practice (archive recolor),shirt_051_new_f05_v03.png
+practice_2,practice/practice_2.png,f07_v02_leaf_teal,practice (archive recolor),shirt_066_new_f07_v02.png
+practice_3,practice/practice_3.png,f08_v02_planet_teal,practice (archive recolor),shirt_074_new_f08_v02.png
+practice_4,practice/practice_4.png,f09_v05_bauhaus_gray,practice (archive recolor),shirt_085_new_f09_v05.png
